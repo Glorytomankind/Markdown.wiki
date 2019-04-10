@@ -14,6 +14,6 @@ ha ganado diferentes premios Eisner a lo largo de los años
 
 ![alt text](https://github.com/Glorytomankind/Markdown/blob/master/Pan/pan-centeno-z.jpg)
 
-[Go to Page 1](page1)
+[Go to Page 1](Pagina1)
 
 [Go to Page 2](page2)
